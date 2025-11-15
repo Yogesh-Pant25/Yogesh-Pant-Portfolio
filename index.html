@@ -1,13 +1,359 @@
 <!doctype html>
+
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Yogesh Pant — Electrical / EPLAN Design Engineer</title>
-  <meta name="description" content="Yogesh Pant — Electrical CAD & EPLAN Engineer. AGV, Subsea, Harness Design, EPLAN automation, PLM/PDM." />
-  <style>/* CSS omitted for brevity */</style>
-</head>
+  <meta name="description" content="Yogesh Pant — Electrical CAD & EPLAN Engineer. AGV, Subsea, Harness Design, EPLAN automation, PLM/PDM." />  <!-- Theme B: Dark Professional (Black + Electric Blue) -->  <style>
+    :root{
+      --bg:#0b0d10;
+      --card:#0f1316;
+      --muted:#9aa7b2;
+      --accent:#08a0ff;
+      --glass: rgba(255,255,255,0.03);
+      --maxw:1100px;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(8,160,255,0.04), transparent), var(--bg);
+      color:#e6f0f6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .container{max-width:var(--maxw);margin:30px auto;padding:28px}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter:blur(6px);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{
+      width:64px;height:64px;border-radius:12px;background:linear-gradient(180deg,#082c3e, #001217);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px;border:1px solid rgba(255,255,255,0.04)
+    }
+    .name{font-size:18px;font-weight:700}
+    .title{font-size:13px;color:var(--muted);margin-top:2px}
+
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:14px}
+    nav a.active, nav a:hover{color:#001017;background:linear-gradient(90deg,var(--accent),#5be0ff);box-shadow:0 4px 18px rgba(8,160,255,0.12);transform:translateY(-1px)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px}
+    .card{background:var(--card);padding:22px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+
+    .intro h1{margin:0;font-size:28px}
+    .intro p{color:var(--muted);margin-top:8px}
+
+    .metrics{display:flex;gap:12px;margin-top:18px}
+    .metric{background:var(--glass);padding:12px;border-radius:12px;min-width:110px;text-align:center}
+    .metric b{display:block;font-size:18px;color:var(--accent)}
+
+    .right-card{display:flex;flex-direction:column;gap:12px}
+    .contact-btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#42c7ff);color:#001017;font-weight:700;text-decoration:none}
+
+    section{margin-top:22px}
+    h2.section-title{font-size:20px;margin:0 0 10px 0}
+
+    /* Experience timeline */
+    .timeline{display:flex;flex-direction:column;gap:16px}
+    .exp-item{display:grid;grid-template-columns:160px 1fr;gap:18px;padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.02)}
+    .exp-meta{color:var(--muted);font-size:13px}
+    .exp-role{font-weight:700;margin-bottom:6px}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .project{padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:0}
+    .tech{font-size:13px;color:var(--muted);margin-top:8px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-weight:600;color:var(--muted)}
+
+    .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .field{display:flex;flex-direction:column}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:10px;color:inherit}
+    textarea{min-height:120px;resize:vertical}
+    .footer{margin-top:26px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      nav{display:none}
+      .container{padding:18px}
+      .contact-form{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+    }
+
+    /* subtle link accent */
+    a.inline-accent{color:var(--accent);font-weight:700}
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .chip{display:inline-block;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.02);font-size:13px}
+  </style></head>
 <body>
-Full code not included due to token limits.
-</body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">YP</div>
+        <div>
+          <div class="name">Yogesh Pant</div>
+          <div class="title">Electrical CAD Engineer • EPLAN / ProPanel • PLM / PDM</div>
+        </div>
+      </div><nav id="main-nav">
+    <a href="#home" data-target="home" class="active">Home</a>
+    <a href="#about" data-target="about">About</a>
+    <a href="#experience" data-target="experience">Experience</a>
+    <a href="#projects" data-target="projects">Projects</a>
+    <a href="#skills" data-target="skills">Skills</a>
+    <a href="#awards" data-target="awards">Awards</a>
+    <a href="#contact" data-target="contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero" data-page>
+    <div>
+      <div class="card intro">
+        <h1>Electrical Engineer focused on EPLAN automation & harness design</h1>
+        <p>5+ years designing electrical systems for AGVs, subsea systems and industrial machinery. I build efficient EPLAN workflows to reduce engineering hours and improve delivery accuracy.</p>
+
+        <div class="metrics">
+          <div class="metric"><b>5+</b><span class="muted">Years exp</span></div>
+          <div class="metric"><b>1000+</b><span class="muted">Hours saved / year</span></div>
+          <div class="metric"><b>3</b><span class="muted">Companies</span></div>
+        </div>
+
+        <p style="margin-top:16px;color:var(--muted)">Currently: <span class="chip">Computer Aided Design Electrical Engineer Grade-II @ Oceaneering</span></p>
+
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="contact-btn" href="#contact">Hire / Contact</a>
+          <a class="chip" href="https://www.linkedin.com/in/yogesh-p-6764a7137" target="_blank">LinkedIn profile</a>
+        </div>
+      </div>
+
+      <section id="about" data-page style="margin-top:18px">
+        <div class="card">
+          <h2 class="section-title">About</h2>
+          <p class="muted">Passionate about delivering high-quality, precise electrical designs while collaborating with cross-functional teams to solve complex engineering challenges.</p>
+
+          <ul style="margin-top:12px;color:var(--muted);line-height:1.6">
+            <li>Hands-on experience in Electrical Control Panel Designing using EPLAN P8 & ProPanel.</li>
+            <li>Panel Layout Designing with AutoCAD & ZWCAD. Strong knowledge of switchgear selection, power distribution, cable sizing and busbar calculations.</li>
+            <li>Proficient in PLC wiring, VFDs, thyristors, transmitter/sensor integration and harness development.</li>
+            <li>Experienced with PLM/PDM (Enovia), Agile tools (Jira) and collaborating with teams in Netherlands & USA.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience" data-page style="margin-top:18px">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+
+          <div class="exp-item card">
+            <div>
+              <div class="exp-meta">Jan 2025 — Present<br/>Chandigarh, India · Hybrid</div>
+            </div>
+            <div>
+              <div class="exp-role">Computer Aided Design Electrical Engineer Grade-II — Oceaneering</div>
+              <div class="muted">Key contributions:</div>
+              <ul style="margin-top:8px;color:var(--muted);line-height:1.6">
+                <li>Designed electrical schematics, wiring layouts and cable harnesses for AGVs (MaxMover, Compact Mover), subsea systems and automation equipment.</li>
+                <li>Built custom EPLAN automation for automatic export of summarized BOM, cable & wire labels and connection lists — exported within seconds.</li>
+                <li>Achieved 1000+ hours annual productivity savings across the team using templates, macros and automated reports.</li>
+                <li>Managed engineering deliverables in PLM/PDM and collaborated with global teams.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-item card">
+            <div>
+              <div class="exp-meta">Nov 2022 — Jan 2025</div>
+            </div>
+            <div>
+              <div class="exp-role">Computer Aided Design Electrical Engineer Grade-I — Oceaneering</div>
+              <div class="muted">Highlights:</div>
+              <ul style="margin-top:8px;color:var(--muted);line-height:1.6">
+                <li>Worked with Agile/Scrum using Jira for sprint planning and cross-team collaboration.</li>
+                <li>Standardized symbol libraries, device macros and project templates to reduce manual design effort.</li>
+                <li>Delivered design packages for AGV and subsea projects; received SPOT Awards for automation deployments.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-item card">
+            <div>
+              <div class="exp-meta">Apr 2021 — Nov 2022 · Gurugram, Haryana</div>
+            </div>
+            <div>
+              <div class="exp-role">Assistant Engineer — Bry-Air (Asia) Pvt Ltd</div>
+              <div class="muted">Work performed:</div>
+              <ul style="margin-top:8px;color:var(--muted);line-height:1.6">
+                <li>Designed electrical control panels and schematics for industrial dehumidifier machines using EPLAN Electric P8.</li>
+                <li>Performed cable sizing, load calculations and created automated BOMs for faster delivery.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-item card">
+            <div>
+              <div class="exp-meta">Nov 2019 — Jul 2020 · Pune</div>
+            </div>
+            <div>
+              <div class="exp-role">Electrical Technician — TE Connectivity</div>
+              <div class="muted">Responsibilities:</div>
+              <ul style="margin-top:8px;color:var(--muted);line-height:1.6">
+                <li>Performed electrical maintenance, testing and troubleshooting on production machinery.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="projects" data-page style="margin-top:18px">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <article class="project card">
+            <h3>Roche CMFOL — Custom AGV</h3>
+            <p class="muted">Full electrical design scope including schematics, wiring, PLC I/O mapping and harness documentation. Delivered independently from initial design to release.</p>
+            <div class="tech">EPLAN P8 • AutoCAD • PLM</div>
+          </article>
+
+          <article class="project card">
+            <h3>MaxMover & Compact Mover — AGV Support</h3>
+            <p class="muted">Handled design revisions, cable harness documentation, PLC wiring and test bench schematics for entertainment and industrial AGVs.</p>
+            <div class="tech">EPLAN • Harness Design • Wiring</div>
+          </article>
+
+          <article class="project card">
+            <h3>P905 Entertainment System — Universal Studios (Support)</h3>
+            <p class="muted">Collaborated with US team to deliver electrical designs and test bench schematics for the entertainment system at Universal Studios Orlando.</p>
+            <div class="tech">EPLAN • Test Bench • Collaboration</div>
+          </article>
+
+          <article class="project card">
+            <h3>EPLAN Automation & BOM Template</h3>
+            <p class="muted">Created summarised BOM templates, automated cable and wire label exports and macros — saving 1000+ hours annually for the engineering team.</p>
+            <div class="tech">EPLAN Automation • Macros • Productivity</div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="skills" data-page style="margin-top:18px">
+        <h2 class="section-title">Skills</h2>
+        <div class="card">
+          <div class="skills">
+            <span class="skill">EPLAN P8</span>
+            <span class="skill">EPLAN ProPanel</span>
+            <span class="skill">AutoCAD / ZWCAD</span>
+            <span class="skill">PLM / PDM (Enovia)</span>
+            <span class="skill">EPLAN Automation</span>
+            <span class="skill">Cable Harness Design</span>
+            <span class="skill">PLC Wiring (Allen Bradley, Siemens)</span>
+            <span class="skill">VFD / Motor Controls</span>
+            <span class="skill">Agile / Jira</span>
+            <span class="skill">Electrical Calculations</span>
+            <span class="skill">Documentation & BOM Management</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="awards" data-page style="margin-top:18px">
+        <h2 class="section-title">Awards & Recognitions</h2>
+        <div class="card">
+          <ul style="color:var(--muted);line-height:1.6">
+            <li>SPOT Award — Oceaneering (Sep 2023) — for automating EPLAN workflows.</li>
+            <li>SPOT Award — Oceaneering (Jan 2024) — for deploying engineering tools and productivity improvements.</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="right-card">
+      <div class="card">
+        <h3>Contact</h3>
+        <p class="muted">Based in Chandigarh, India • Open to opportunities</p>
+        <p style="margin-top:8px">Email: <a class="inline-accent" href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p>Phone: <span class="muted">+91 00000 00000</span></p>
+        <div style="margin-top:12px"><a class="chip" href="/resume.pdf" target="_blank">Download Resume (PDF)</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Quick Links</h3>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+          <a class="chip" href="https://www.linkedin.com/in/yogesh-p-6764a7137" target="_blank">LinkedIn</a>
+          <a class="chip" href="#projects">Projects</a>
+          <a class="chip" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Availability</h3>
+        <p class="muted">Open to full-time roles, contract work, and freelance projects related to electrical design, harness development, and EPLAN automation.</p>
+      </div>
+
+    </aside>
+  </section>
+
+  <section id="contact" data-page style="margin-top:22px">
+    <h2 class="section-title">Get in touch</h2>
+    <div class="card">
+      <form onsubmit="sendMail(event)">
+        <div class="contact-form">
+          <div class="field"><label>Name</label><input id="name" placeholder="Your name" required></div>
+          <div class="field"><label>Email</label><input id="email" type="email" placeholder="you@domain.com" required></div>
+          <div class="field" style="grid-column:1 / -1"><label>Message</label><textarea id="message" placeholder="Tell me about your project or role..." required></textarea></div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+          <button type="submit" class="contact-btn">Send message</button>
+          <div class="muted">Or email directly: <a class="inline-accent" href="mailto:your.email@example.com">your.email@example.com</a></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <div class="footer">© Yogesh Pant • Electrical Design & EPLAN Automation • Built with care</div>
+
+</main>
+
+  </div>  <script>
+    // Simple navigation highlight & hash routing
+    const navLinks = document.querySelectorAll('#main-nav a');
+    function setActive(hash){
+      navLinks.forEach(a=>a.classList.remove('active'));
+      const match = document.querySelector('#main-nav a[href="#'+hash+'"]');
+      if(match) match.classList.add('active');
+    }
+    function showHashSection(){
+      const hash = location.hash.replace('#','') || 'home';
+      setActive(hash);
+      // scroll into view
+      const el = document.getElementById(hash);
+      if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+    window.addEventListener('hashchange', showHashSection);
+    document.addEventListener('DOMContentLoaded', ()=>{
+      navLinks.forEach(a=>a.addEventListener('click',()=>{}));
+      showHashSection();
+    });
+
+    // contact form: open mailto (simple and works offline)
+    function sendMail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const subject = encodeURIComponent('Portfolio contact from ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);
+      window.location.href = `mailto:your.email@example.com?subject=${subject}&body=${body}`;
+    }
+  </script></body>
 </html>
